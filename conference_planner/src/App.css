@@ -1,0 +1,104 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  background-color: #f3e8ff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #2d1e4a;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f3e8ff;
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #d0bdf4;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(45, 30, 74, 0.2);
+  z-index: 1000;
+  height: 70px;
+  width: 100%;
+}
+
+.navbar h2 {
+  color: #4a148c;
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.navbar nav button {
+  background-color: #b692f6;
+  border: none;
+  padding: 0.5rem 1.25rem;
+  color: white;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.navbar nav button:hover {
+  background-color: #9a79d9;
+  transform: translateY(-1px);
+}
+
+/* Main Content Area */
+.main-content {
+  flex: 1;
+  padding-top: 70px; /* Matches navbar height */
+  width: 100%;
+  overflow-y: auto;
+}
+
+/* Full Screen Sections */
+.full-screen-section {
+  min-height: calc(100vh - 70px);
+  width: 100%;
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 1rem;
+    flex-direction: column;
+    height: auto;
+    gap: 1rem;
+  }
+  
+  .navbar h2 {
+    font-size: 1.3rem;
+  }
+  
+  .main-content {
+    padding-top: 120px; /* Adjusted for stacked navbar */
+  }
+  
+  .navbar nav {
+    width: 100%;
+    justify-content: center;
+  }
+}

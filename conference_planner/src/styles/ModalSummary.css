@@ -1,0 +1,78 @@
+/* Overlay Background */
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+/* Popup Container */
+.popup {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 80%;
+  max-width: 800px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.3s ease;
+  color: #0b2c5f; /* Dark blue text */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Popup Title */
+.popup-title {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Total Cost Text */
+.popup-total {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #2e7d32; /* Optional: green for cost highlight */
+  margin-bottom: 20px;
+}
+
+/* Table Styling */
+.popup-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.popup-table th,
+.popup-table td {
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+  border: 1px solid #ccc;
+  color: #333;
+  background-color: #f9f9f9;
+}
+
+/* Close Button */
+.close-btn {
+  background-color: #003366;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+  transition: background-color 0.2s ease;
+}
+
+.close-btn:hover {
+  background-color: #002244;
+}
